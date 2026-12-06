@@ -1,0 +1,15 @@
+[
+ {"q": "Machine shows IE and no water is coming in", "expect": "tap"},
+ {"q": "Display shows OE and the water stays in the drum", "expect": "drain filter"},
+ {"q": "UE error appears while washing a heavy blanket", "expect": "blanket"},
+ {"q": "The machine is shaking a lot and shows vS", "expect": "level"},
+ {"q": "The door will not lock and the screen shows dL", "expect": "latch"},
+ {"q": "The display shows PE", "expect": "unplug"},
+ {"q": "FE error, there is too much water in the drum", "expect": "unplug"},
+ {"q": "I see E3 on the screen", "expect": "reset"},
+ {"q": "Machine shows FF during winter", "expect": "thaw"},
+ {"q": "The start button is not working and CL is shown", "expect": "lock button"},
+ {"q": "Machine smells bad after washing", "should_refuse": true},
+ {"q": "Display shows E99", "should_refuse": true},
+ {"q": "How do I change the spin speed?", "should_refuse": true}
+]
